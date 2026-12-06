@@ -68,16 +68,17 @@
 ---
 
 
-<h3 align="center">📊 GitHub Statistics</h3>
+<h3 align="center">📊 GitHub Activity</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishalGautam-vg&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishalGautam-vg&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+  <a href="https://github.com/VishalGautam-vg?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github" alt="Repositories"/>
+  </a>
+  <a href="https://github.com/VishalGautam-vg">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-black?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VishalGautam-vg&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
 
 
 ### 🤝 Connect With Me
