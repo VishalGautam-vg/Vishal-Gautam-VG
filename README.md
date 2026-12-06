@@ -1,91 +1,112 @@
 
 <h1 align="center">Hi 👋, I'm Vishal Gautam</h1>
+
 <h3 align="center">Aspiring Software Developer | Java Developer</h3>
 
 <p align="center">
-  Passionate about software development, problem-solving, and building real-world applications.
+  Building applications, solving problems, and continuously learning new technologies.
+</p>
+
+<p align="center">
+  <a href="https://github.com/VishalGautam-vg">
+    <img src="https://img.shields.io/badge/GitHub-VishalGautam--vg-black?style=for-the-badge&logo=github"/>
+  </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 Final-year Computer Science Engineering student.
 - 💻 Interested in Software Development and Java Backend Development.
-- 🌱 Currently strengthening my Java, DSA, and backend development skills.
-- 🚀 Working on real-world projects to improve my development skills.
-- 🎯 Goal: To become a skilled Software Developer.
+- 🌱 Currently strengthening my Java and Data Structures & Algorithms.
+- 🚀 Building real-world projects to improve my development skills.
+- 🧠 Interested in problem-solving, backend systems, and application development.
+- 🎯 Working towards becoming a professional Software Developer.
 
+---
 
-<h3 align="left">🛠️ Languages and Tools</h3>
+## 🛠️ Technical Skills
 
-<p align="left">
-  <a href="https://www.java.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-  </a>
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  </a>
-  <a href="https://react.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45" alt="React"/>
-  </a>
-  <a href="https://nodejs.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45" height="45" alt="Express"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
-  </a>
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python"/>
 </p>
 
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express"/>
+</p>
 
-### 📌 Featured Projects
+### Database and Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode"/>
+</p>
 
-- **Wanderlust:** Full-stack travel listing application.
-- **Yatra Sarthi:** Smart crowd management and AI-based missing person assistance system.
-- **Weather App:** React-based weather application using OpenWeather API.
+---
 
-### 📚 Currently Learning
+## 🚀 Featured Projects
+
+### 1. Wanderlust
+Full-stack travel listing application.
+
+- User authentication and authorization.
+- Create, update, and delete travel listings.
+- Reviews and ratings.
+- Image uploads using Cloudinary.
+
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS, Bootstrap.
+
+[View Repository](https://github.com/VishalGautam-vg/Wanderlust)
+
+### 2. Weather Application
+A React-based application that displays weather information using an external weather API.
+
+**Tech Stack:** React.js, JavaScript, Material UI, OpenWeather API.
+
+[View Repository](https://github.com/VishalGautam-vg/weather-app-react)
+
+### 3. Yatra Sarthi
+Final-year project focused on smart crowd management and AI-based missing-person assistance at public events.
+
+**Focus Areas:** Crowd monitoring, person detection, geofencing, and missing-person assistance.
+
+---
+
+## 📚 Currently Learning
 
 - Advanced Java
 - Data Structures and Algorithms
 - Java Backend Development
+- Database Connectivity and Backend Concepts
 
 ---
 
-
-<h3 align="center">📊 GitHub Activity</h3>
+## 📊 GitHub Activity
 
 <p align="center">
   <a href="https://github.com/VishalGautam-vg?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github" alt="Repositories"/>
+    <img src="https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github"/>
   </a>
   <a href="https://github.com/VishalGautam-vg">
-    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-black?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
 
+---
 
+## 🤝 Connect With Me
 
-### 🤝 Connect With Me
+<p>
+  <a href="https://github.com/VishalGautam-vg">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
-- GitHub: [VishalGautam-vg](https://github.com/VishalGautam-vg)
+---
 
 <p align="center">
-  <i>Learning, Building, and Improving Every Day.</i>
+  <b>Learning Every Day | Building Real Projects | Growing as a Developer 🚀</b>
 </p>
+
 
