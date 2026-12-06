@@ -16,8 +16,6 @@
 - 🚀 Working on real-world projects to improve my development skills.
 - 🎯 Goal: To become a skilled Software Developer.
 
-### 🛠️ Technical Skills
-
 
 <h3 align="left">🛠️ Languages and Tools</h3>
 
