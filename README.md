@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Vishal Gautam Developer Banner">
+</p>
 <h1 align="center">Hi 👋, I'm Vishal Gautam</h1>
 
 <h3 align="center">Aspiring Software Developer | Java Developer</h3>
