@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="github-banner.png" width="100%" alt="Vishal Gautam Developer Banner">
+ <p align="center">
+  <img src="https://raw.githubusercontent.com/VishalGautam-vg/Vishal-Gautam-VG/main/40edab91-dd22-4d4a-bcdf-52375301fa86.png" width="100%" alt="Vishal Gautam Developer Banner">
 </p>
 <h1 align="center">Hi 👋, I'm Vishal Gautam</h1>
 
